@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The ground rules for using this site and our guides.">
+<title>Terms of Use — Kevi Wise</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{--navy:#0D1F3C;--green:#059142;--green-light:#E8F5EE;--cream:#FAF7F2;--warm:#F0EBE1;--text:#1A1A1A;--muted:#6B7080;--border:#DDD8CE;--white:#FFFFFF;--gold:#C8922A;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);font-size:16px;line-height:1.7;}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5%;border-bottom:0.5px solid var(--border);position:sticky;top:0;background:var(--white);z-index:100;}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--navy);text-decoration:none;}
+.nav-logo span{color:var(--green);}
+.nav-links{display:flex;gap:32px;align-items:center;list-style:none;}
+.nav-links a{text-decoration:none;font-size:14px;color:var(--muted);transition:color 0.2s;}
+.nav-links a:hover,.nav-links a.active{color:var(--navy);}
+.nav-cta{background:var(--green);color:#fff !important;padding:10px 22px;border-radius:4px;font-weight:500 !important;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;border:none;background:none;padding:4px;}
+.hamburger span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px;}
+.mobile-menu{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:var(--white);z-index:200;flex-direction:column;align-items:center;justify-content:center;gap:32px;}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{font-size:24px;font-family:'Cormorant Garamond',serif;color:var(--navy);text-decoration:none;font-weight:700;}
+.mobile-close{position:absolute;top:24px;right:5%;font-size:28px;cursor:pointer;color:var(--navy);background:none;border:none;}
+
+/* PAGE HERO */
+.page-hero{background:var(--cream);padding:80px 5% 72px;}
+.page-hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.page-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--green);margin-bottom:16px;}
+.page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,5vw,64px);font-weight:700;color:var(--navy);line-height:1.1;margin-bottom:20px;}
+.page-hero h1 em{font-style:italic;color:var(--green);}
+.page-hero-sub{font-size:17px;color:var(--muted);line-height:1.75;max-width:480px;}
+.kevi-portrait{background:var(--navy);border-radius:12px;padding:40px 32px;text-align:center;color:#fff;box-shadow:8px 8px 0 var(--green);}
+.kevi-monogram{width:100px;height:100px;border-radius:50%;background:var(--green);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:700;}
+.kevi-portrait h2{font-family:'Cormorant Garamond',serif;font-size:28px;margin-bottom:8px;}
+.kevi-tagline{font-size:13px;font-style:italic;color:#7EEAA0;margin-bottom:24px;}
+.kevi-stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.kevi-stat{background:rgba(255,255,255,0.06);border-radius:8px;padding:14px;}
+.kevi-stat-num{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:#fff;}
+.kevi-stat-label{font-size:11px;color:rgba(255,255,255,0.45);margin-top:2px;}
+
+/* STORY */
+.story-section{padding:80px 5%;}
+.story-inner{max-width:780px;margin:0 auto;}
+.section-label{font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--green);margin-bottom:12px;display:block;}
+.story-inner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,3.5vw,46px);font-weight:700;color:var(--navy);line-height:1.15;margin-bottom:28px;}
+.story-inner p{font-size:17px;color:var(--muted);line-height:1.8;margin-bottom:22px;}
+.story-inner p strong{color:var(--text);font-weight:500;}
+.pull-quote{border-left:4px solid var(--green);padding:20px 24px;margin:36px 0;background:var(--green-light);border-radius:0 10px 10px 0;}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;color:var(--navy);line-height:1.6;margin:0;}
+
+/* TIMELINE */
+.timeline-section{background:var(--cream);padding:80px 5%;}
+.timeline-inner{max-width:900px;margin:0 auto;}
+.timeline-inner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.5vw,44px);font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:48px;}
+.timeline{position:relative;padding-left:32px;}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--green);}
+.timeline-item{position:relative;margin-bottom:36px;padding-left:20px;}
+.timeline-item::before{content:'';position:absolute;left:-37px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--green);border:2px solid var(--white);}
+.timeline-year{font-size:11px;font-weight:600;letter-spacing:0.1em;color:var(--green);text-transform:uppercase;margin-bottom:4px;}
+.timeline-item h3{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--navy);margin-bottom:6px;}
+.timeline-item p{font-size:14px;color:var(--muted);line-height:1.65;margin:0;}
+
+/* VALUES */
+.values-section{padding:80px 5%;}
+.values-inner{max-width:1200px;margin:0 auto;}
+.values-inner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.5vw,44px);font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:12px;}
+.values-inner>p{font-size:16px;color:var(--muted);max-width:580px;margin-bottom:40px;line-height:1.7;}
+.values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+.value-card{border:0.5px solid var(--border);border-radius:8px;padding:24px;background:var(--white);}
+.value-icon{font-size:28px;margin-bottom:12px;}
+.value-card h3{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--navy);margin-bottom:8px;}
+.value-card p{font-size:14px;color:var(--muted);line-height:1.65;margin:0;}
+
+/* CTA */
+.about-cta{background:var(--navy);padding:80px 5%;text-align:center;}
+.about-cta h2{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,50px);font-weight:700;color:#fff;line-height:1.2;margin-bottom:14px;}
+.about-cta p{font-size:17px;color:rgba(255,255,255,0.6);max-width:520px;margin:0 auto 36px;line-height:1.7;}
+.btn-primary{background:var(--green);color:#fff;padding:16px 36px;border-radius:4px;font-size:16px;font-weight:500;text-decoration:none;display:inline-block;transition:background 0.2s;}
+.btn-primary:hover{background:#047535;}
+.about-tagline{font-family:'Cormorant Garamond',serif;font-size:17px;font-style:italic;color:#7EEAA0;margin-top:40px;}
+
+/* FOOTER */
+footer{background:var(--navy);color:rgba(255,255,255,0.45);padding:48px 5% 32px;}
+.footer-inner{max-width:1200px;margin:0 auto;}
+.footer-bottom{border-top:0.5px solid rgba(255,255,255,0.1);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.footer-bottom p{font-size:13px;}
+.footer-bottom a{color:rgba(255,255,255,0.45);text-decoration:none;}
+.footer-brand-line{display:flex;align-items:center;gap:24px;margin-bottom:32px;flex-wrap:wrap;}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap;}
+.footer-links a{text-decoration:none;font-size:14px;color:rgba(255,255,255,0.45);}
+.footer-links a:hover{color:#fff;}
+
+@media(max-width:900px){
+  .page-hero-inner{grid-template-columns:1fr;gap:40px;}
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+}
+
+.legal{padding:64px 5% 88px;}
+.legal-inner{max-width:760px;margin:0 auto;}
+.legal h2{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--navy);margin:40px 0 10px;}
+.legal p,.legal li{font-size:16px;color:var(--text);line-height:1.8;margin-bottom:12px;}
+.legal ul{padding-left:22px;margin-bottom:12px;}
+.legal a{color:var(--green);}
+.legal-updated{font-size:13px;color:var(--muted);margin-bottom:8px;}
+.legal-note{background:var(--cream);border-left:3px solid var(--green);padding:14px 18px;border-radius:4px;margin:8px 0 8px;}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Kevi<span>Wise</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="guides.html">Guides</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="guides.html" class="nav-cta">Browse all guides</a></li>
+  </ul>
+  <button class="hamburger" onclick="document.querySelector('.mobile-menu').classList.add('open')" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu">
+  <button class="mobile-close" onclick="document.querySelector('.mobile-menu').classList.remove('open')">&times;</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="guides.html">Guides</a>
+  <a href="contact.html">Contact</a>
+</div>
+<div class="page-hero"><div class="page-hero-inner">
+<p class="page-eyebrow">Legal</p>
+<h1>Terms of <em>use</em></h1>
+<p class="page-hero-sub">The ground rules for using this site and our guides.</p>
+</div></div>
+<div class="legal"><div class="legal-inner">
+<p class="legal-updated">Last updated: December 2026</p>
+
+<h2>Using this site</h2>
+<p>By using keviwise.com and buying our guides, you agree to these terms. If you don't agree, please don't use the site.</p>
+<h2>Your licence</h2>
+<p>When you buy a guide you receive a personal, non-transferable licence to read and use it for yourself. You may not copy, resell, share, republish or distribute the guides or any part of them, including through file-sharing sites.</p>
+<h2>Educational purpose only</h2>
+<p>Our guides share general information and the author's experience. They are not legal, financial, tax or professional advice. Every business and every country is different, so please take advice from a qualified professional before making important decisions. Results are not guaranteed.</p>
+<h2>How our guides are made</h2>
+<p>Our guides are written and edited by Kevi Wise, with AI tools used to help with drafting and research. Everything is reviewed and edited before it is published.</p>
+<h2>Intellectual property</h2>
+<p>Kevi Wise, MentorMy, and all guide text, covers and images are our intellectual property. All rights are reserved.</p>
+<h2>Limitation of liability</h2>
+<p>We provide the guides "as is". To the fullest extent permitted by law, we are not liable for any loss or damage arising from your use of the site or the guides.</p>
+<h2>Changes</h2>
+<p>We may update these terms from time to time. Continued use of the site means you accept the updated terms.</p>
+
+<p style="margin-top:36px;">Questions? <a href="contact.html">Contact us</a> or email <a href="contact.html">hello@keviwise.com</a>.</p>
+</div></div>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand-line">
+      <a href="index.html" class="nav-logo" style="color:#fff;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;text-decoration:none;">Kevi<span style="color:#7EEAA0;">Wise</span></a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="guides.html">Guides</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refund.html">Refunds</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Kevi Wise. All rights reserved.</p>
+      <p><a href="contact.html">hello@keviwise.com</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
