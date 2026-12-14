@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Practical sales skills for people who never saw themselves as salespeople.">
+<title>Selling & Sales Success — Kevi Wise</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{--navy:#0D1F3C;--green:#059142;--green-light:#E8F5EE;--cream:#FAF7F2;--warm:#F0EBE1;--text:#1A1A1A;--muted:#6B7080;--border:#DDD8CE;--white:#FFFFFF;--gold:#C8922A;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);font-size:16px;line-height:1.7;}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5%;border-bottom:0.5px solid var(--border);position:sticky;top:0;background:var(--white);z-index:100;}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--navy);text-decoration:none;}
+.nav-logo span{color:var(--green);}
+.nav-links{display:flex;gap:32px;align-items:center;list-style:none;}
+.nav-links a{text-decoration:none;font-size:14px;color:var(--muted);transition:color 0.2s;}
+.nav-links a:hover,.nav-links a.active{color:var(--navy);}
+.nav-cta{background:var(--green);color:#fff !important;padding:10px 22px;border-radius:4px;font-weight:500 !important;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;border:none;background:none;padding:4px;}
+.hamburger span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px;}
+.mobile-menu{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:var(--white);z-index:200;flex-direction:column;align-items:center;justify-content:center;gap:32px;}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{font-size:24px;font-family:'Cormorant Garamond',serif;color:var(--navy);text-decoration:none;font-weight:700;}
+.mobile-close{position:absolute;top:24px;right:5%;font-size:28px;cursor:pointer;color:var(--navy);background:none;border:none;}
+
+/* PAGE HERO */
+.page-hero{background:var(--cream);padding:80px 5% 72px;}
+.page-hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.page-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--green);margin-bottom:16px;}
+.page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,5vw,64px);font-weight:700;color:var(--navy);line-height:1.1;margin-bottom:20px;}
+.page-hero h1 em{font-style:italic;color:var(--green);}
+.page-hero-sub{font-size:17px;color:var(--muted);line-height:1.75;max-width:480px;}
+.kevi-portrait{background:var(--navy);border-radius:12px;padding:40px 32px;text-align:center;color:#fff;box-shadow:8px 8px 0 var(--green);}
+.kevi-monogram{width:100px;height:100px;border-radius:50%;background:var(--green);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:700;}
+.kevi-portrait h2{font-family:'Cormorant Garamond',serif;font-size:28px;margin-bottom:8px;}
+.kevi-tagline{font-size:13px;font-style:italic;color:#7EEAA0;margin-bottom:24px;}
+.kevi-stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.kevi-stat{background:rgba(255,255,255,0.06);border-radius:8px;padding:14px;}
+.kevi-stat-num{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:#fff;}
+.kevi-stat-label{font-size:11px;color:rgba(255,255,255,0.45);margin-top:2px;}
+
+/* STORY */
+.story-section{padding:80px 5%;}
+.story-inner{max-width:780px;margin:0 auto;}
+.section-label{font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--green);margin-bottom:12px;display:block;}
+.story-inner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,3.5vw,46px);font-weight:700;color:var(--navy);line-height:1.15;margin-bottom:28px;}
+.story-inner p{font-size:17px;color:var(--muted);line-height:1.8;margin-bottom:22px;}
+.story-inner p strong{color:var(--text);font-weight:500;}
+.pull-quote{border-left:4px solid var(--green);padding:20px 24px;margin:36px 0;background:var(--green-light);border-radius:0 10px 10px 0;}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;color:var(--navy);line-height:1.6;margin:0;}
+
+/* TIMELINE */
+.timeline-section{background:var(--cream);padding:80px 5%;}
+.timeline-inner{max-width:900px;margin:0 auto;}
+.timeline-inner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.5vw,44px);font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:48px;}
+.timeline{position:relative;padding-left:32px;}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--green);}
+.timeline-item{position:relative;margin-bottom:36px;padding-left:20px;}
+.timeline-item::before{content:'';position:absolute;left:-37px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--green);border:2px solid var(--white);}
+.timeline-year{font-size:11px;font-weight:600;letter-spacing:0.1em;color:var(--green);text-transform:uppercase;margin-bottom:4px;}
+.timeline-item h3{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--navy);margin-bottom:6px;}
+.timeline-item p{font-size:14px;color:var(--muted);line-height:1.65;margin:0;}
+
+/* VALUES */
+.values-section{padding:80px 5%;}
+.values-inner{max-width:1200px;margin:0 auto;}
+.values-inner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.5vw,44px);font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:12px;}
+.values-inner>p{font-size:16px;color:var(--muted);max-width:580px;margin-bottom:40px;line-height:1.7;}
+.values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+.value-card{border:0.5px solid var(--border);border-radius:8px;padding:24px;background:var(--white);}
+.value-icon{font-size:28px;margin-bottom:12px;}
+.value-card h3{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--navy);margin-bottom:8px;}
+.value-card p{font-size:14px;color:var(--muted);line-height:1.65;margin:0;}
+
+/* CTA */
+.about-cta{background:var(--navy);padding:80px 5%;text-align:center;}
+.about-cta h2{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,50px);font-weight:700;color:#fff;line-height:1.2;margin-bottom:14px;}
+.about-cta p{font-size:17px;color:rgba(255,255,255,0.6);max-width:520px;margin:0 auto 36px;line-height:1.7;}
+.btn-primary{background:var(--green);color:#fff;padding:16px 36px;border-radius:4px;font-size:16px;font-weight:500;text-decoration:none;display:inline-block;transition:background 0.2s;}
+.btn-primary:hover{background:#047535;}
+.about-tagline{font-family:'Cormorant Garamond',serif;font-size:17px;font-style:italic;color:#7EEAA0;margin-top:40px;}
+
+/* FOOTER */
+footer{background:var(--navy);color:rgba(255,255,255,0.45);padding:48px 5% 32px;}
+.footer-inner{max-width:1200px;margin:0 auto;}
+.footer-bottom{border-top:0.5px solid rgba(255,255,255,0.1);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.footer-bottom p{font-size:13px;}
+.footer-bottom a{color:rgba(255,255,255,0.45);text-decoration:none;}
+.footer-brand-line{display:flex;align-items:center;gap:24px;margin-bottom:32px;flex-wrap:wrap;}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap;}
+.footer-links a{text-decoration:none;font-size:14px;color:rgba(255,255,255,0.45);}
+.footer-links a:hover{color:#fff;}
+
+@media(max-width:900px){
+  .page-hero-inner{grid-template-columns:1fr;gap:40px;}
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+}
+
+.page-hero-inner{display:block !important;max-width:1000px;margin:0 auto;}
+.page-hero-inner h1{max-width:none;}
+.sec{padding:72px 5%;}
+.sec-inner{max-width:1000px;margin:0 auto;}
+.sec h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.2vw,40px);font-weight:700;color:var(--navy);margin-bottom:14px;line-height:1.2;}
+.sec p{font-size:16px;line-height:1.8;margin-bottom:14px;max-width:720px;}
+.sec.alt{background:var(--cream);}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:28px;}
+.cards.two{grid-template-columns:repeat(2,1fr);}
+@media(max-width:700px){.cards.two{grid-template-columns:1fr;}}
+.card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:28px;text-decoration:none;color:inherit;display:block;transition:box-shadow .2s;}
+.card:hover{box-shadow:0 6px 24px rgba(13,31,60,.1);}
+.card .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:500;margin-bottom:8px;}
+.card h3{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--navy);margin-bottom:8px;line-height:1.15;}
+.card p{font-size:15px;color:var(--muted);margin-bottom:12px;}
+.card .more{font-size:14px;color:var(--green);font-weight:500;}
+.badge{display:inline-block;font-size:11px;padding:3px 10px;border-radius:12px;background:var(--green-light);color:var(--green);font-weight:500;margin-bottom:10px;}
+.badge.soon{background:#FDF3DC;color:#9A6A10;}
+.list{list-style:none;margin:10px 0 18px;max-width:720px;}
+.list li{padding:10px 0 10px 28px;position:relative;border-bottom:0.5px solid var(--border);font-size:16px;line-height:1.6;}
+.list li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;border-radius:50%;background:var(--green);}
+.btn-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px;}
+.btn-main{background:var(--green);color:#fff;padding:14px 28px;border-radius:4px;text-decoration:none;font-weight:500;font-size:15px;}
+.btn-line{border:1.5px solid var(--navy);color:var(--navy);padding:13px 26px;border-radius:4px;text-decoration:none;font-weight:500;font-size:15px;}
+.quote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--navy);border-left:3px solid var(--green);padding-left:20px;margin:24px 0;max-width:720px;}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Kevi<span>Wise</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="series.html">Series</a></li>
+    <li><a href="guides.html">Guides</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="guides.html" class="nav-cta">Browse all guides</a></li>
+  </ul>
+  <button class="hamburger" onclick="document.querySelector('.mobile-menu').classList.add('open')" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu">
+  <button class="mobile-close" onclick="document.querySelector('.mobile-menu').classList.remove('open')">&times;</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="series.html">Series</a>
+  <a href="guides.html">Guides</a>
+  <a href="contact.html">Contact</a>
+</div>
+<div class="page-hero"><div class="page-hero-inner">
+<p class="page-eyebrow">Series 2 · In development</p>
+<h1>Selling &amp; <em>Sales Success</em></h1>
+<p class="page-hero-sub">Practical sales skills for people who never saw themselves as salespeople.</p>
+</div></div>
+
+<div class="sec"><div class="sec-inner">
+<h2>Selling is a skill, not a personality</h2>
+<p>Most people are told that great sellers are born, not made. That's not what experience shows. Selling is simply understanding people, listening well and being honest about what you offer, and all of that can be learned.</p>
+<ul class="list">
+<li>Plain-English guides, one clear topic at a time</li>
+<li>Real scripts and examples you can adapt to your own style</li>
+<li>Built for beginners, introverts and anyone who feels uncomfortable "selling"</li>
+<li>Same three-edition format as MentorMy: Basic, Standard and Complete</li>
+</ul>
+<h2>First title in preparation</h2>
+<p><strong>Selling for Introverts &amp; Reluctant Sellers.</strong> Want to hear when it's ready? Send a short message and we'll let you know.</p>
+<div class="btn-row"><a class="btn-main" href="contact.html">Tell me when it's ready</a><a class="btn-line" href="series.html">All series</a></div>
+</div></div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand-line">
+      <a href="index.html" class="nav-logo" style="color:#fff;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;text-decoration:none;">Kevi<span style="color:#7EEAA0;">Wise</span></a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="series.html">Series</a>
+        <a href="guides.html">Guides</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refund.html">Refunds</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Kevi Wise. All rights reserved.</p>
+      <p><a href="contact.html">hello@keviwise.com</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
