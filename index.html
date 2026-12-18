@@ -45,8 +45,9 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5
 .hero{background:var(--cream);padding:96px 5% 80px;}
 .hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
 .hero-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--green);margin-bottom:18px;}
-.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(44px,5vw,68px);font-weight:700;color:var(--navy);line-height:1.08;margin-bottom:22px;}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,4.2vw,58px);font-weight:700;color:var(--navy);line-height:1.08;margin-bottom:22px;}
 .hero h1 em{font-style:italic;color:var(--green);}
+.hero h1 .nw{white-space:nowrap;}
 .hero-sub{font-size:18px;color:var(--muted);line-height:1.75;margin-bottom:36px;max-width:480px;}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center;}
 .btn-primary{background:var(--green);color:#fff;padding:16px 32px;border-radius:4px;font-size:16px;font-weight:500;text-decoration:none;display:inline-block;transition:background 0.2s,transform 0.15s;}
@@ -240,7 +241,7 @@ footer{background:var(--navy);color:rgba(255,255,255,0.45);padding:48px 5% 32px;
   <div class="hero-inner">
     <div>
       <p class="hero-eyebrow">MentorMy Series &nbsp;·&nbsp; by Kevi Wise</p>
-      <h1>Business Guides From Someone Who <em>Actually Built</em> All His Businesses Personally!</h1>
+      <h1>Business Guides From Someone Who <em>Actually Built</em> All His <span class="nw">Businesses Personally!</span></h1>
       <p class="hero-sub">Twenty practical guides covering the businesses most people want to start — from first-day research all the way to franchising and a profitable exit. Written by someone who has built, lost, and rebuilt businesses for fifty years.</p>
       <div class="hero-actions">
         <a href="guides.html" class="btn-primary">Browse all 20 guides</a>
