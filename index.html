@@ -207,13 +207,30 @@ footer{background:var(--navy);color:rgba(255,255,255,0.45);padding:48px 5% 32px;
   .newsletter-form{flex-direction:column;}
   .hero-visual{grid-template-columns:1fr 1fr;}
 }
+
+/* mascot */
+.mascot-nav{height:38px;width:38px;border-radius:50%;object-fit:cover;object-position:top;background:#F5EFE6;vertical-align:middle;margin-right:10px;border:1.5px solid var(--green,#059142);}
+.nav-logo{display:inline-flex;align-items:center;}
+.page-hero{position:relative;overflow:hidden;}
+.mascot-hero{position:absolute;right:7%;bottom:0;height:var(--mh,300px);width:auto;pointer-events:none;}
+footer{position:relative;}
+.mascot-foot{position:absolute;right:6%;bottom:100%;height:130px;width:auto;pointer-events:none;margin-bottom:-1px;}
+.mascot-band{background:var(--cream,#F5EFE6);padding:56px 5%;}
+.mascot-band-inner{max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:48px;}
+.mascot-band img{height:380px;width:auto;flex:none;}
+.mascot-band h2{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,44px);color:var(--navy,#0D1F3C);line-height:1.15;margin-bottom:14px;}
+.mascot-band h2 em{color:var(--green,#059142);}
+.mascot-band p{color:#555;font-size:16px;line-height:1.7;margin-bottom:22px;max-width:480px;}
+.mascot-mid{display:block;margin:0 auto 24px;height:240px;width:auto;}
+@media(max-width:1000px){.mascot-hero{display:none;}.mascot-band-inner{flex-direction:column;text-align:center;gap:24px;}.mascot-band img{height:300px;}.mascot-foot{height:100px;right:4%;}}
+@media(max-width:480px){.mascot-nav{height:32px;width:32px;}}
 </style>
 </head>
 <body>
 
 <!-- NAV -->
 <nav>
-  <a href="index.html" class="nav-logo">Kevi<span>Wise</span></a>
+  <a href="index.html" class="nav-logo"><img class="mascot-nav" src="images/mascot-head.webp" alt="" width="38" height="38">Kevi<span>Wise</span></a>
   <ul class="nav-links">
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
@@ -298,7 +315,7 @@ footer{background:var(--navy);color:rgba(255,255,255,0.45);padding:48px 5% 32px;
   <div class="kevi-inner">
     <div>
       <div class="kevi-card">
-        <div class="kevi-monogram">KW</div>
+        <img class="kevi-monogram" src="images/mascot-head.webp" alt="Kevi Wise, waving hello" style="object-fit:cover;object-position:top;background:#F5EFE6;display:block;">
         <span class="kevi-tag">Kevi Wise</span>
         <h3>Five decades of real business</h3>
         <p>Not theory. Not a business school case study. Earned knowledge from a life fully lived in commerce.</p>
@@ -339,6 +356,17 @@ footer{background:var(--navy);color:rgba(255,255,255,0.45);padding:48px 5% 32px;
 .ll-card h3{font-family:'Cormorant Garamond',serif;font-size:24px;margin:6px 0 8px;line-height:1.2;}
 .ll-card p{font-size:14px;color:rgba(255,255,255,0.65);line-height:1.6;margin:0;}
 </style>
+<div class="mascot-band">
+  <div class="mascot-band-inner">
+    <img src="images/mascot-lg.webp" alt="Kevi waving hello" loading="lazy" width="170" height="380">
+    <div>
+      <h2>Hello, and <em>welcome.</em></h2>
+      <p>Take your time, look around, and pick the guide that fits the business you want to build. Every guide comes in three editions, so you can start small and upgrade later.</p>
+      <div class="hero-actions"><a href="guides.html" class="btn-primary">Browse all guides</a></div>
+    </div>
+  </div>
+</div>
+
 <section class="ll">
   <div class="ll-inner">
     <span class="section-label" style="color:#7EEAA0;">Wisdom lived · Honestly shared</span>
@@ -480,7 +508,7 @@ footer{background:var(--navy);color:rgba(255,255,255,0.45);padding:48px 5% 32px;
 </div>
 
 <!-- FOOTER -->
-<footer>
+<footer><img class="mascot-foot" src="images/mascot-sm.webp" alt="" loading="lazy">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand">
